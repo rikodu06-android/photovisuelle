@@ -1,15 +1,20 @@
+# Fichiers de build
+/build/
+/app/build/
+
+# Fichiers de configuration IDE
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+
+# Fichiers système
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+Thumbs.db
+
+# Fichiers de logs
+*.log
+
+# Fichiers de cache
+*.cache
+
+# Clés et secrets (à ne jamais versionner)
 local.properties
